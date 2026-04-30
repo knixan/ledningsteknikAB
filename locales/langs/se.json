@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "about": "Om oss",
+    "services": "Tjänster",
+    "brif": "BRiF",
+    "team": "Personal",
+    "contact": "Kontakt",
+    "findUs": "Hitta hit",
+    "cta": "Kontakta oss",
+    "menuAriaLabel": "Meny",
+    "themeAriaLabel": "Byt tema"
+  },
+  "hero": {
+    "badge": "Auktoriserade av BRiF & STVF",
+    "h1": "Relining.",
+    "h1Highlight": "Nya rör",
+    "h1After": "utan",
+    "h1Line3": "att gräva eller riva.",
+    "description": "Verksamma i Norr- och Västerbotten med fokus på Piteå, Luleå, Boden, Älvsbyn och Skellefteå. Vi förnyar rör och ledningar – snabbt, kostnadseffektivt och med minimal störning.",
+    "ctaPrimary": "Kontakta oss",
+    "ctaSecondary": "Om oss",
+    "locations": "Piteå · Luleå · Boden · Älvsbyn · Skellefteå",
+    "imgAlt": "Relining-arbete i rörsystem"
+  },
+  "about": {
+    "label": "Om oss",
+    "title": "Specialister på rörförnyelse",
+    "p1": "Vi är specialister på rörförnyelse (även kallat <bold>relining med flexibelt foder</bold> eller strumpmetoden), rörinspektioner och ledningsutredningar.",
+    "p2": "Som medlemmar i <bold>BRiF</bold> har vi auktoriserad personal med utbildningar från BRiF för relining och från <bold>STVF</bold> för rörinspektion. Detta garanterar hög kvalitet och professionalism i alla våra uppdrag.",
+    "p3": "Vi utför tjänster för en bred kundkrets, inklusive kommuner, Fortifikationsverket, större fastighetsägare och privatpersoner som kan dra nytta av ROT-avdraget.",
+    "value1Title": "Kundnöjdhet är A och O",
+    "value1Text": "Väletablerat företag med fokus på kvalitet och kundnöjdhet i varje uppdrag.",
+    "value2Title": "ISO 9001",
+    "value2Text": "Kvalitetsledning som genomsyrar hela vår verksamhet och våra processer.",
+    "value3Title": "ISO 14001",
+    "value3Text": "Miljöledning som säkerställer hållbara metoder i allt vi gör.",
+    "certLabel": "Certifierade & auktoriserade av"
+  },
+
+  "certInfo": {
+    "stvf": {
+      "name": "STVF",
+      "fullName": "Sveriges TV-inspektionsföretags Förening",
+      "intro": "STVF är den svenska branschföreningen för företag som arbetar med TV-inspektion av avloppsledningar och rörsystem.",
+      "purpose": "Att höja kvaliteten på rörinspektioner genom auktorisation och standardisering.",
+      "auth": "De ansvarar för att utbilda och examinera operatörer. En STVF-auktoriserad inspektör har bevisat att de kan tolka skador och skick på rör enligt gällande regler (t.ex. publikation P122).",
+      "value": "Genom att anlita ett STVF-anslutet företag säkerställer man att besiktningsunderlaget är juridiskt och tekniskt korrekt inför renovering eller vid garantibesiktningar."
+    },
+    "brif": {
+      "name": "BRiF",
+      "fullName": "Branschföreningen för Relining i Fastigheter",
+      "intro": "BRiF samlar företag som arbetar med relining – att renovera rör inifrån utan att behöva gräva upp dem eller riva väggar.",
+      "purpose": "Kvalitetssäkring av metoder och material vid renovering av spillvatten- och dagvattenledningar i fastigheter.",
+      "control": "BRiF har tagit fram ett kontrollprogram där medlemsföretagen förbinder sig att följa strikta riktlinjer. De utför även stickprovskontroller på utförda arbeten.",
+      "value": "Relining är en komplex metod. BRiF fungerar som en garant för att arbetet håller hög kvalitet och att materialet som används är testat och godkänt."
+    },
+    "sintef": {
+      "name": "SINTEF",
+      "fullName": "Stiftelsen for industriell og teknisk forskning",
+      "intro": "SINTEF är ett norskt forskningsinstitut och ett av Europas största oberoende forskningsorganisationer. Inom svensk byggbransch är de mest kända för sina tekniska godkännanden.",
+      "role": "De bedriver forskning, utveckling och certifiering inom en mängd områden, från energi och miljö till byggnadsteknik.",
+      "tg": "En produkt som är SINTEF-godkänd har genomgått hårda tester. Det är en mycket stark kvalitetsstämpel som visar att produkten lever upp till nordiska krav på hållbarhet och säkerhet – särskilt viktigt vid våtrumsarbete och relining.",
+      "independent": "Till skillnad från branschföreningar är SINTEF en forskningsstiftelse, vilket ger deras certifieringar en mycket hög tyngd på marknaden."
+    },
+    "purposeLabel": "Syfte",
+    "authLabel": "Auktorisation",
+    "valueLabel": "Vikt för fastighetsägare",
+    "controlLabel": "Kontroll",
+    "roleLabel": "Roll",
+    "tgLabel": "Tekniskt Godkännande (TG)",
+    "independentLabel": "Oberoende"
+  },
+  "services": {
+    "label": "Tjänster",
+    "title": "Vad vi erbjuder",
+    "description": "Hela vägen från inspektion till färdig lösning – med auktoriserad personal och dokumenterad kvalitet i varje steg.",
+    "service1Title": "Relining i Fastigheter",
+    "service1Text": "Kostnads- och tidseffektiva lösningar för avloppsrenovering med flexibelt foder. Livslängd jämförbar med traditionellt stambyte – men med avsevärt mindre störning. Boende kan stanna kvar i sina hem under hela processen.",
+    "service2Title": "Relining i Mark",
+    "service2Text": "Relining av markförlagda spill- och dagvattenledningar upp till 300 mm. Med robotfräs återöppnas anslutande grenrör och serviceledningar exakt – effektiv och hållbar renovering med minimala störningar.",
+    "service3Title": "Rörinspektion",
+    "service3Text": "Auktoriserade rörinspektörer certifierade av STVF. Vi följer gällande branschstandarder: P93 för markledningar och T25 för fastighetsledningar – för korrekt och tillförlitlig bedömning av era rörsystem.",
+    "service4Title": "Kanaltätningar",
+    "service4Text": "Professionell tätning av kanaler, genomföringar och rörgenomföringar. Vi säkrar mot vatten- och gasläckage med beprövade material och metoder – en viktig del i ett komplett ledningsskydd och energieffektivt fastighetsunderhåll.",
+    "canalTitle": "Kanaltätningar för ett tätt och säkert system",
+    "canalDesc": "Tätning, robotfräsning och precision – vi löser detaljerna som gör skillnaden.",
+    "canalImgAlt": "Kanaltätning närbild"
+  },
+  "team": {
+    "label": "Personal",
+    "title": "Vårt team",
+    "description": "Möt personerna bakom Ledningsteknik AB.",
+    "role_relining_manager": "Verksamhetsansvarig Relining",
+    "role_inspection_manager": "Verksamhetsansvarig Rörinspektion",
+    "role_technician": "Reliningstekniker"
+  },
+  "contact": {
+    "label": "Kontakta oss",
+    "titleLine1": "Har du frågor?",
+    "titleLine2": "Hör av dig.",
+    "description": "Fyll i formuläret så återkommer vi så snart som möjligt – eller ring oss direkt.",
+    "addressLabel": "Besöksadress",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-post",
+    "phone_office": "Kontor: 0911-105 15",
+    "phone_martin": "Martin: 070-644 65 75",
+    "phone_johan": "Johan: 070-294 21 75",
+    "fieldFirstName": "Förnamn",
+    "fieldLastName": "Efternamn",
+    "fieldEmail": "E-post",
+    "fieldPhone": "Telefonnummer",
+    "fieldCity": "Stad/Ort",
+    "fieldMessage": "Meddelande",
+    "fieldMessagePlaceholder": "Berätta kort om ditt ärende...",
+    "submit": "Skicka!",
+    "submitting": "Skickar...",
+    "successMsg": "Tack! Vi återkommer så snart som möjligt.",
+    "errorFirstName": "Förnamn krävs",
+    "errorLastName": "Efternamn krävs",
+    "errorEmail": "Ogiltig e-post",
+    "errorMessage": "Meddelande krävs (minst 5 tecken)"
+  },
+  "findUs": {
+    "label": "Hitta hit",
+    "titleLine1": "Välkommen till",
+    "titleLine2": "vårt kontor.",
+    "description": "Vi finns i Öjebyn utanför Piteå och är verksamma i hela Norr- och Västerbotten.",
+    "addressLabel": "Besöksadress",
+    "directions": "Vägbeskrivning",
+    "mapTitle": "Karta över Ledningsteknik AB"
+  },
+  "footer": {
+    "navHeading": "Navigering",
+    "navAbout": "Om företaget",
+    "navRelining": "Relining",
+    "navInspection": "Rörinspektion",
+    "navBrif": "BRiF",
+    "navTeam": "Personal",
+    "navContact": "Kontakt",
+    "contactHeading": "Kontakt",
+    "copyright": "© 2026 Ledningsteknik AB. Alla rättigheter förbehållna.",
+    "credit": "Kod och Design av Josefine."
+  }
+}

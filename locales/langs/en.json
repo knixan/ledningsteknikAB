@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "about": "About us",
+    "services": "Services",
+    "brif": "BRiF",
+    "team": "Team",
+    "contact": "Contact",
+    "findUs": "Find us",
+    "cta": "Contact us",
+    "menuAriaLabel": "Menu",
+    "themeAriaLabel": "Toggle theme"
+  },
+  "hero": {
+    "badge": "Authorized by BRiF & STVF",
+    "h1": "Relining.",
+    "h1Highlight": "New pipes",
+    "h1After": "without",
+    "h1Line3": "digging or demolition.",
+    "description": "Operating in northern Sweden with focus on Piteå, Luleå, Boden, Älvsbyn and Skellefteå. We renew pipes and conduits – quickly, cost-effectively and with minimal disruption.",
+    "ctaPrimary": "Contact us",
+    "ctaSecondary": "About us",
+    "locations": "Piteå · Luleå · Boden · Älvsbyn · Skellefteå",
+    "imgAlt": "Relining work in a pipe system"
+  },
+  "about": {
+    "label": "About us",
+    "title": "Specialists in pipe renewal",
+    "p1": "We are specialists in pipe renewal (also known as <bold>relining with flexible liner</bold> or the inversion method), pipe inspections and pipeline investigations.",
+    "p2": "As members of <bold>BRiF</bold> we have authorized staff with training from BRiF for relining and from <bold>STVF</bold> for pipe inspection. This guarantees high quality and professionalism in all our assignments.",
+    "p3": "We provide services for a broad customer base, including municipalities, the Swedish Fortifications Agency, larger property owners and private individuals who can benefit from the ROT tax deduction.",
+    "value1Title": "Customer satisfaction is key",
+    "value1Text": "Well-established company focused on quality and customer satisfaction in every assignment.",
+    "value2Title": "ISO 9001",
+    "value2Text": "Quality management that permeates our entire operations and processes.",
+    "value3Title": "ISO 14001",
+    "value3Text": "Environmental management ensuring sustainable methods in everything we do.",
+    "certLabel": "Certified & authorized by"
+  },
+
+  "certInfo": {
+    "stvf": {
+      "name": "STVF",
+      "fullName": "Sveriges TV-inspektionsföretags Förening",
+      "intro": "STVF is the Swedish trade association for companies working with CCTV inspection of sewer pipes and pipe systems.",
+      "purpose": "To raise the quality of pipe inspections through authorization and standardization.",
+      "auth": "They are responsible for training and examining operators. A STVF-authorized inspector has proven their ability to interpret pipe damage and condition according to applicable regulations (e.g. publication P122).",
+      "value": "By hiring a STVF-affiliated company you ensure that the inspection report is legally and technically correct before renovation or warranty inspections."
+    },
+    "brif": {
+      "name": "BRiF",
+      "fullName": "Branschföreningen för Relining i Fastigheter",
+      "intro": "BRiF brings together companies working with relining – renovating pipes from the inside without the need to excavate or demolish walls.",
+      "purpose": "Quality assurance of methods and materials in the renovation of waste and stormwater pipes in buildings.",
+      "control": "BRiF has developed a control programme where member companies commit to following strict guidelines. They also carry out random checks on completed work.",
+      "value": "Relining is a complex method. BRiF acts as a guarantor that the work is of high quality and that the materials used are tested and approved."
+    },
+    "sintef": {
+      "name": "SINTEF",
+      "fullName": "Foundation for Industrial and Technical Research",
+      "intro": "SINTEF is a Norwegian research institute and one of Europe's largest independent research organisations. In the Nordic construction industry they are best known for their technical approvals.",
+      "role": "They conduct research, development and certification across many areas, from energy and environment to building technology.",
+      "tg": "A product with SINTEF approval has undergone rigorous testing. It is a very strong quality mark showing that the product meets Nordic requirements for durability and safety – especially important in wet-room work and relining.",
+      "independent": "Unlike trade associations, SINTEF is a research foundation, giving their certifications very high credibility on the market."
+    },
+    "purposeLabel": "Purpose",
+    "authLabel": "Authorization",
+    "valueLabel": "Value for property owners",
+    "controlLabel": "Quality control",
+    "roleLabel": "Role",
+    "tgLabel": "Technical Approval (TG)",
+    "independentLabel": "Independence"
+  },
+  "services": {
+    "label": "Services",
+    "title": "What we offer",
+    "description": "All the way from inspection to finished solution – with authorized personnel and documented quality at every step.",
+    "service1Title": "Relining in Buildings",
+    "service1Text": "Cost- and time-effective solutions for drain renovation using flexible liner. Lifetime comparable to traditional pipe replacement – but with significantly less disruption. Residents can remain in their homes throughout the process.",
+    "service2Title": "Relining in Ground",
+    "service2Text": "Relining of underground waste- and stormwater pipes up to 300 mm. A robotic cutter precisely reopens connecting branch pipes and service lines – efficient and sustainable renovation with minimal disruption.",
+    "service3Title": "Pipe Inspection",
+    "service3Text": "Authorized pipe inspectors certified by STVF. We follow applicable industry standards: P93 for underground pipes and T25 for building pipes – for correct and reliable assessment of your pipe systems.",
+    "service4Title": "Duct Sealing",
+    "service4Text": "Professional sealing of ducts, penetrations and pipe penetrations. We secure against water and gas leaks using proven materials and methods – an important part of complete pipe protection and energy-efficient property maintenance.",
+    "canalTitle": "Duct sealing for a tight and safe system",
+    "canalDesc": "Sealing, robotic cutting and precision – we handle the details that make the difference.",
+    "canalImgAlt": "Close-up of duct sealing"
+  },
+  "team": {
+    "label": "Team",
+    "title": "Our team",
+    "description": "Meet the people behind Ledningsteknik AB.",
+    "role_relining_manager": "Operations Manager Relining",
+    "role_inspection_manager": "Operations Manager Pipe Inspection",
+    "role_technician": "Relining Technician"
+  },
+  "contact": {
+    "label": "Contact us",
+    "titleLine1": "Have a question?",
+    "titleLine2": "Get in touch.",
+    "description": "Fill in the form and we'll get back to you as soon as possible – or call us directly.",
+    "addressLabel": "Office address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "phone_office": "Office: +46 911-105 15",
+    "phone_martin": "Martin: +46 70-644 65 75",
+    "phone_johan": "Johan: +46 70-294 21 75",
+    "fieldFirstName": "First name",
+    "fieldLastName": "Last name",
+    "fieldEmail": "Email",
+    "fieldPhone": "Phone number",
+    "fieldCity": "City",
+    "fieldMessage": "Message",
+    "fieldMessagePlaceholder": "Briefly describe your inquiry...",
+    "submit": "Send!",
+    "submitting": "Sending...",
+    "successMsg": "Thank you! We'll get back to you as soon as possible.",
+    "errorFirstName": "First name is required",
+    "errorLastName": "Last name is required",
+    "errorEmail": "Invalid email address",
+    "errorMessage": "Message is required (at least 5 characters)"
+  },
+  "findUs": {
+    "label": "Find us",
+    "titleLine1": "Welcome to",
+    "titleLine2": "our office.",
+    "description": "We are located in Öjebyn outside Piteå and operate throughout northern Sweden.",
+    "addressLabel": "Office address",
+    "directions": "Get directions",
+    "mapTitle": "Map of Ledningsteknik AB"
+  },
+  "footer": {
+    "navHeading": "Navigation",
+    "navAbout": "About the company",
+    "navRelining": "Relining",
+    "navInspection": "Pipe inspection",
+    "navBrif": "BRiF",
+    "navTeam": "Team",
+    "navContact": "Contact",
+    "contactHeading": "Contact",
+    "copyright": "© 2026 Ledningsteknik AB. All Rights Reserved.",
+    "credit": "Code and Design by Josefine."
+  }
+}
