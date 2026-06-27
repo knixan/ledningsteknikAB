@@ -25,7 +25,7 @@ export function SiteNavbar() {
   const otherLang = allLangs.find((l) => l.value !== currentLang.value)!;
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 bg-background/100 backdrop-blur border-b border-border shadow-sm">
+    <header className="fixed inset-x-0 top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
       <nav className="mx-auto max-w-7xl container-px h-16 flex items-center justify-between">
         <Link href="#top" className="shrink-0 bg-white rounded-md ">
           <Image
@@ -40,7 +40,7 @@ export function SiteNavbar() {
         <ul className="hidden md:flex items-center gap-7 text-sm font-medium">
           {NAV_LINKS.map(({ href, key }) => (
             <li key={href}>
-              <Link href={href} className="text-foreground/70 hover:text-foreground transition-colors">
+              <Link href={href} className="text-gray-600 hover:text-gray-900 transition-colors">
                 {t(key)}
               </Link>
             </li>
@@ -53,7 +53,7 @@ export function SiteNavbar() {
             size="sm"
             onClick={() => onChangeLang(otherLang.value)}
             aria-label={`Switch to ${otherLang.label}`}
-            className="text-sm font-medium gap-1.5"
+            className="text-sm font-medium gap-1.5 text-gray-700 hover:text-gray-900 hover:bg-gray-100"
           >
             <span>{otherLang.icon}</span>
             <span className="hidden sm:inline">{otherLang.label}</span>
@@ -63,6 +63,7 @@ export function SiteNavbar() {
             size="icon"
             onClick={toggleTheme}
             aria-label={t("nav.themeAriaLabel")}
+            className="text-gray-700 hover:text-gray-900 hover:bg-gray-100"
           >
             <Sun className="h-4 w-4 hidden dark:block" />
             <Moon className="h-4 w-4 dark:hidden" />
@@ -73,7 +74,7 @@ export function SiteNavbar() {
           <Button
             variant="ghost"
             size="icon"
-            className="md:hidden"
+            className="md:hidden text-gray-700 hover:text-gray-900 hover:bg-gray-100"
             onClick={() => setOpen((v) => !v)}
             aria-label={t("nav.menuAriaLabel")}
           >
@@ -83,13 +84,13 @@ export function SiteNavbar() {
       </nav>
 
       {open && (
-        <div className="md:hidden bg-background/95 backdrop-blur border-b border-border px-6 pb-5">
+        <div className="md:hidden bg-white border-b border-gray-200 px-6 pb-5">
           <ul className="flex flex-col gap-4 pt-4 text-sm font-medium">
             {NAV_LINKS.map(({ href, key }) => (
               <li key={href}>
                 <Link
                   href={href}
-                  className="text-foreground/70 hover:text-foreground transition-colors"
+                  className="text-gray-600 hover:text-gray-900 transition-colors"
                   onClick={() => setOpen(false)}
                 >
                   {t(key)}
