@@ -2,6 +2,8 @@
 
 Corporate website for Ledningsteknik AB, a pipe relining and inspection company operating in northern Sweden. Built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4.
 
+![Ledningsteknik AB mockup](public/ledningsteknik-mockup.png)
+
 ## Tech Stack
 
 | Category | Technology |
